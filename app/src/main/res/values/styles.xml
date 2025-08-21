@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/rosa_primary</item>
+        <item name="colorPrimaryDark">@color/rosa_dark</item>
+        <item name="colorAccent">@color/rosa_accent</item>
+        <item name="android:statusBarColor">@color/rosa_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <!-- Texto título principal -->
+    <style name="TextTitle">
+        <item name="android:textColor">@color/rosa_primary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginBottom">24dp</item>
+    </style>
+
+    <!-- Texto subtítulo -->
+    <style name="TextSubtitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Botón principal moderno -->
+    <style name="BotonPrincipal" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/rosa_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Botón secundario outline moderno -->
+    <style name="BotonSecundario" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/rosa_primary</item>
+        <item name="strokeColor">@color/rosa_primary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:elevation">2dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Input fields modernos -->
+    <style name="InputModern" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/rosa_primary</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">@color/rosa_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="prefixTextColor">@color/rosa_primary</item>
+        <item name="boxBackgroundColor">@color/white</item>
+    </style>
+
+    <!-- CheckBox moderno -->
+    <style name="CheckboxModern" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/rosa_primary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- RadioButton moderno -->
+    <style name="RadiobuttonModern" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/rosa_primary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Spinner moderno SIMPLIFICADO -->
+    <style name="SpinnerModern">
+        <item name="android:background">@android:drawable/btn_dropdown</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>
